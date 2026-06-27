@@ -1,0 +1,16 @@
+torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+grad-cam
+lime
+shap
+streamlit
+matplotlib
+scikit-learn
+pandas
+numpy
+opencv-python
+Pillow
+tqdm
+seaborn
+jupyter
+ipykernel
+kaggle

@@ -1,0 +1,9 @@
+@"
+venv/
+data/
+__pycache__/
+*.pyc
+*.pth
+.streamlit/
+xai_outputs/
+"@ | Out-File -FilePath .gitignore -Encoding utf8
